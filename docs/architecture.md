@@ -1,6 +1,6 @@
 # Architecture
 
-This describes the logical design. Components marked **target** are not complete.
+This describes the logical design, not a finished system. What exists today is listed under [Component status](#component-status).
 
 ## Pipeline
 

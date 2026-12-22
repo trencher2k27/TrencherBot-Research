@@ -34,7 +34,7 @@ Status labels are used consistently across this repository:
 ## Architecture at a glance
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph Ingest
         G[Geyser gRPC<br/>executed transactions]
         D[Deshred stream<br/>pre-execution]
